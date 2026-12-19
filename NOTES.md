@@ -5,3 +5,10 @@ Small scratchpad for my personal thoughts while working on this.
 **Entry 1**
 Refreshing on OOP again because since React ditched Class components it's been only FP for many many years - fun times. This resource is great https://valand.dev/systemic-ts
 
+**Entry 2**
+Adding a CLAUDE.md to limit the LLM's suggestions
+
+**Entry 3**
+Taking the explicit decision based on the specs and existing legacy code that categories are determined by the prefix in the name e.g. `Conjured`, `Sulfuras` and `Backstage passes` are defined in the spec, but their names are longer.
+
+To make the system more robust, a conversion from plain `string` to a defined type is needed.

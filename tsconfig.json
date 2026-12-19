@@ -1,18 +1,17 @@
 {
   "compilerOptions": {
     "module": "commonjs",
-    "target": "es5",
+    "target": "es2020",
     "strict": true,
     "noImplicitAny": false,
     "sourceMap": true,
-    "baseUrl": "./",
     "resolveJsonModule": true,
     "esModuleInterop": true,
     "skipLibCheck": true,
     "types": ["node", "vitest/globals"],
     "paths": {
       "@/*": [
-        "app/*"
+        "./app/*"
       ]
     }
   },

@@ -1,0 +1,3 @@
+{
+  "jestrunner.vitestCommand": "node ${workspaceFolder}/.vscode/vitest-jest-runner.mjs"
+}
