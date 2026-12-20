@@ -15,3 +15,6 @@ To make the system more robust, a conversion from plain `string` to a defined ty
 
 **Entry 4**
 Did not know about approval testing, since i never had to work on such legacy codebases before. Always been mostly about making sure the existing tests were solid. Good to know
+
+**Entry 4**
+Conjured items are a modifier on top of the categories, they can apply to any type.
