@@ -28,3 +28,6 @@ Then, a central location would "apply" the change, taking into account the modif
 
 **Entry 6**
 For fun lets get the coverage to 100%
+
+**Entry 7**
+Started some async/await and workers exercise on branch feat/async. Didn't have time to finish
