@@ -1,10 +1,4 @@
-import {
-  Item,
-  ItemCategory,
-  ItemConfig,
-  ItemModifier,
-  itemToModifier,
-} from "./item";
+import { Item, ItemCategory, ItemModifier, itemToModifier } from "./item";
 
 export type HandlerFunction = (item: Item) => void;
 

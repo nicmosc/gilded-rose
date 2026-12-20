@@ -18,3 +18,13 @@ Did not know about approval testing, since i never had to work on such legacy co
 
 **Entry 4**
 Conjured items are a modifier on top of the categories, they can apply to any type.
+
+**Entry 5**
+Decided to settle for a handler-first approach to apply each change to items for now, since the current state does not call for anything more complex.
+
+However, one could envision changing the handlers to just returning "diffs" - that dont account for modifiers.
+
+Then, a central location would "apply" the change, taking into account the modifiers and limits. This will be most useful when there are many modifiers that need to be applied in multiple handlers.
+
+**Entry 6**
+For fun lets get the coverage to 100%

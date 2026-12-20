@@ -10,10 +10,6 @@ export enum ItemModifier {
   CONJURED = "Conjured",
 }
 
-export type ItemConfig = {
-  modifier: ItemModifier;
-};
-
 export class Item {
   name: string;
   sellIn: number;
