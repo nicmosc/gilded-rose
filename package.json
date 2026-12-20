@@ -3,10 +3,11 @@
   "version": "1.0.0",
   "description": "Gilded Rose kata in TypeScript",
   "scripts": {
-    "precompile": "rimraf app/**/*.js test/**/*.js",
+    "precompile": "rimraf app/**/*.js app-async/**/*.js bench/**/*.js test/**/*.js",
     "compile": "tsc",
-    "pretest": "rimraf app/**/*.js test/**/*.js",
-    "test": "vitest --coverage"
+    "pretest": "rimraf app/**/*.js app-async/**/*.js bench/**/*.js test/**/*.js",
+    "test": "vitest --coverage",
+    "bench": "ts-node bench/run.ts"
   },
   "license": "MIT",
   "private": true,

@@ -4,6 +4,10 @@ node_modules
 typings
 app/**/*.js
 app/**/*.js.map
+app-async/**/*.js
+app-async/**/*.js.map
+bench/**/*.js
+bench/**/*.js.map
 test/**/*.js
 test/**/*.js.map
 coverage
