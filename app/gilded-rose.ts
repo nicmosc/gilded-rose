@@ -1,10 +1,5 @@
-import {
-  Item,
-  ItemCategory,
-  ItemModifier,
-  itemToCategory,
-  itemToModifier,
-} from "./item";
+import { handlerMap } from "./handlers";
+import { Item, itemToCategory, itemToModifier } from "./item";
 
 export class GildedRose {
   items: Array<Item>;
@@ -15,10 +10,11 @@ export class GildedRose {
 
   updateQuality() {
     for (const item of this.items) {
-      if (itemToCategory(item) === ItemCategory.STANDARD) {
-        updateStandardQuality(item);
-      }
+      const handler = handlerMap[itemToCategory(item)];
+      handler(item);
     }
+
+    return this.items;
   }
 
   updateQuality_deprecated() {
@@ -78,16 +74,4 @@ export class GildedRose {
 
     return this.items;
   }
-}
-
-export function updateStandardQuality(item: Item): Item {
-  if (item.sellIn > 0) {
-    item.quality = Math.max(item.quality - 1, 0);
-  } else {
-    item.quality = Math.max(item.quality - 2, 0);
-  }
-
-  item.sellIn = item.sellIn - 1;
-
-  return item;
 }

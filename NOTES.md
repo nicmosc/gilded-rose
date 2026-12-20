@@ -12,3 +12,6 @@ Adding a CLAUDE.md to limit the LLM's suggestions
 Taking the explicit decision based on the specs and existing legacy code that categories are determined by the prefix in the name e.g. `Conjured`, `Sulfuras` and `Backstage passes` are defined in the spec, but their names are longer.
 
 To make the system more robust, a conversion from plain `string` to a defined type is needed.
+
+**Entry 4**
+Did not know about approval testing, since i never had to work on such legacy codebases before. Always been mostly about making sure the existing tests were solid. Good to know
